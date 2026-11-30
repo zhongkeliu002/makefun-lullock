@@ -1,15 +1,15 @@
-// Lullock — the hand-in program for the make.fun bedtime-puzzle bounty
-// (Node 22, standard library only). The game itself is this directory's
-// game/ folder: plain static files a desktop browser loads offline
-// (game/index.html and its ES modules, no library, no network request).
-// One slow session: turn a crescent moon into the stars, watch the
-// moonlit garden gradually dim and quiet, and end on a short breathing
-// cue. No score, no timer, no fail state — the whole point is a calm
+// Lullock — hand-in program for the make.fun bedtime-puzzle bounty (Node
+// 22, standard library only). The game lives in this directory's game/
+// folder: plain static files a desktop browser opens offline
+// (game/index.html plus its ES modules; no library, no network request).
+// One unhurried session: turn a crescent moon into the stars while the
+// moonlit garden slowly dims and quiets, closing on a short breathing
+// cue. No score, no timer, no way to fail — the entire point is a calm
 // wind-down. This program copies game/ and screenshots/ from beside this
-// file to /output and writes /output/dossier.json, the summary the judge
-// reads, with the vendored make.fun library. The screenshots in
-// screenshots/ are real renders of the game's own ?shot=start|play|end
-// scenes in headless Chromium, the first by name the cover.
+// file into /output and writes /output/dossier.json, the summary the
+// judge reads, using the vendored make.fun library. The screenshots in
+// screenshots/ are genuine renders of the game's own ?shot=start|play|end
+// scenes taken in headless Chromium, the first of them the cover.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
